@@ -1,0 +1,19 @@
+pipeline {
+     agent any
+
+     stages {
+         stages('compile') {
+            steps {
+                bat'javac hello.java'
+  
+           }
+     }
+     stages {
+         stages('run') {
+            steps {
+                bat 'java hello'
+  
+             }
+      }
+  }
+}
